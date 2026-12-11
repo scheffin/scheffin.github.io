@@ -19,7 +19,7 @@ Research Seminar, KTH Royal Institute of Technology
 June 2026
 :::
 ::: {.talk-links}
-[Slides](slides/scheffel_kth_2026.pdf){.talk-btn target="_blank" rel="noopener noreferrer"}
+[Slides](slides/scheffel_kth_2026.pdf){.talk-btn .talk-btn-slides target="_blank" rel="noopener noreferrer"}
 :::
 :::
 :::
@@ -39,7 +39,7 @@ Research Seminar, Free University of Bozen-Bolzano
 May 2026
 :::
 ::: {.talk-links}
-[Slides](slides/scheffel_unbiz2026.pdf){.talk-btn target="_blank" rel="noopener noreferrer"}
+[Slides](slides/scheffel_unbiz2026.pdf){.talk-btn .talk-btn-slides target="_blank" rel="noopener noreferrer"}
 :::
 :::
 :::
@@ -60,7 +60,7 @@ August 2025
 :::
 ::: {.talk-links}
 [Website](https://www.cmstatistics.org/EcoSta2025/index.php){.talk-btn target="_blank" rel="noopener noreferrer"}
-[Slides](slides/scheffel_ecosta_2025.pdf){.talk-btn target="_blank" rel="noopener noreferrer"}
+[Slides](slides/scheffel_ecosta_2025.pdf){.talk-btn .talk-btn-slides target="_blank" rel="noopener noreferrer"}
 :::
 :::
 :::
@@ -81,7 +81,7 @@ June 2025
 :::
 ::: {.talk-links}
 [Website](https://eva2025.unc.edu/){.talk-btn target="_blank" rel="noopener noreferrer"}
-[Slides](slides/scheffel_eva_2025.pdf){.talk-btn target="_blank" rel="noopener noreferrer"}
+[Slides](slides/scheffel_eva_2025.pdf){.talk-btn .talk-btn-slides target="_blank" rel="noopener noreferrer"}
 :::
 :::
 :::
@@ -101,7 +101,7 @@ Asymptotics of Peaks-over-Threshold Estimators in Long Memory Linear Time Series
 March 2025
 :::
 ::: {.talk-links}
-[Slides](slides/scheffel_gpsd_2025.pdf){.talk-btn target="_blank" rel="noopener noreferrer"}
+[Slides](slides/scheffel_gpsd_2025.pdf){.talk-btn .talk-btn-slides target="_blank" rel="noopener noreferrer"}
 :::
 :::
 :::

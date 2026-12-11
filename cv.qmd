@@ -1,9 +1,9 @@
 ---
-title: "CV"
+title: "Curriculum Vitae"
 ---
 
 ::: {.content-visible when-format="html"}
-[Download CV (PDF)](cv.pdf){.dissertation-btn .dissertation-btn-primary download="Ioan_Scheffel_CV.pdf"}
+[Download CV (PDF)](cv.pdf){.dissertation-btn .dissertation-btn-primary style="--accent: #36858f; --accent-dark: #36858f;" download="Ioan_Scheffel_CV.pdf"}
 :::
 
 ## Education
@@ -11,6 +11,8 @@ title: "CV"
 ::: {.cv-entry}
 ::: {.cv-date}
 2023–2026
+
+[Dissertation](dissertation.qmd){.pub-btn}
 :::
 ::: {.cv-main}
 **PhD candidate in Mathematics**, University of Stuttgart
@@ -19,7 +21,7 @@ Advisor: Marco Oesting
 
 Topic: Modeling and Statistical Analysis of Extremes in Stationary Stochastic Processes
 
-Dissertation submitted August 2026
+Dissertation defended 17 November 2026
 :::
 :::
 
@@ -57,6 +59,8 @@ Advisor: Jürgen Dippon
 ::: {.cv-entry}
 ::: {.cv-date}
 2023–present
+
+[Research](research.qmd){.pub-btn}
 :::
 ::: {.cv-main}
 **Research Assistant**, Institute of Stochastics and Applications, University of Stuttgart
@@ -68,12 +72,11 @@ Advisor: Jürgen Dippon
 ::: {.cv-entry}
 ::: {.cv-date}
 2020–present
+
+[Teaching](teaching.qmd){.pub-btn}
 :::
 ::: {.cv-main}
 **Teaching Assistant and Tutor**, University of Stuttgart
-
-Led tutorials, exercise classes, and lecture-style exercise sessions; prepared and graded assignments; held student consultations; contributed to exam preparation.
 :::
 :::
 
-**Courses:** Measure and Probability Theory; Mathematical Statistics; Stochastic Processes; Stochastics and Numerical Mathematics for Teacher Education; Analysis I–II; Higher Mathematics for Physicists I–II; Mathematics for Economists I–II.

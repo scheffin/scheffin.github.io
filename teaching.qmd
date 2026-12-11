@@ -2,7 +2,11 @@
 title: "Teaching"
 ---
 
+::: {.approachability-panel}
+
 Since 2020, I have worked as a teaching assistant and tutor at the University of Stuttgart. I have led tutorials, exercise classes, and lecture-style exercise sessions, prepared and graded assignments, held student consultations, and contributed to exam preparation.
+
+:::
 
 ## Courses
 

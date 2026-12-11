@@ -1,3 +1,46 @@
+/* Approximate CMYK screen palette: organized basis, curiosity and creativity accents. */
+:root {
+  --basis: #57708f;
+  --cooperative: #e0e68f;
+  --accent: #a80559;
+  --accent-dark: #a80559;
+  --accent-pale: #f3f5f8;
+  --accent-hover: #790440;
+  --bs-link-color: #a80559;
+  --bs-link-hover-color: #790440;
+}
+
+body {
+  color: #303238;
+  background: #fff;
+}
+
+a { color: var(--accent-dark); }
+a:hover { color: var(--accent-hover); }
+h1, h2, h3 { color: var(--basis); }
+
+.navbar {
+  background-color: var(--basis) !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .nav-link.active { color: #fff; }
+.navbar .nav-link:hover { color: #fff; text-decoration: underline; }
+
+body.music-page {
+  --accent: #e68000;
+  --accent-dark: #995300;
+  --accent-pale: #fff6e9;
+  --bs-link-color: #995300;
+}
+
+.music-page .music-intro {
+  border-left: 0.3rem solid var(--accent);
+  padding: 1rem 1.4rem;
+  background: var(--accent-pale);
+}
+
 body {
   line-height: 1.6;
 }
@@ -40,8 +83,8 @@ body {
 
 .talk-abbr {
   display: inline-block;
-  background: #1098ad;
-  color: #ffffff;
+  background: #f3f5f8;
+  color: #004dcc;
   font-weight: 700;
   font-size: 0.9rem;
   line-height: 1;
@@ -60,6 +103,7 @@ body {
 }
 
 .talk-title {
+  color: var(--basis);
   font-size: 1.05rem;
   font-weight: 600;
   line-height: 1.45;
@@ -67,13 +111,14 @@ body {
 }
 
 .talk-event {
+  color: #686868;
   font-size: 0.98rem;
   line-height: 1.4;
   margin: 0 0 0.1rem 0;
 }
 
 .talk-date {
-  color: #8a8a8a;
+  color: #686868;
   font-size: 0.98rem;
   margin: 0 0 0.7rem 0;
 }
@@ -97,6 +142,15 @@ body {
   text-transform: uppercase;
   background: transparent;
 }
+
+.talk-btn:hover,
+.talk-btn:focus-visible {
+  color: var(--basis);
+  border-color: var(--basis);
+  text-decoration: underline;
+}
+
+
 .pub-list {
   margin-top: 1.2rem;
 }
@@ -111,7 +165,7 @@ body {
 
 .pub-abbr {
   display: inline-block;
-  background: #1098ad;
+  background: #000000;
   color: #ffffff;
   font-weight: 700;
   font-size: 0.9rem;
@@ -120,6 +174,11 @@ body {
   border-radius: 0.22rem;
   white-space: nowrap;
   text-align: center;
+}
+
+#preprints .pub-abbr {
+  background: #f0e8cc;
+  color: #303238;
 }
 
 .pub-body {
@@ -187,8 +246,8 @@ body {
 }
 
 .bibtex-details[open] > summary {
-  border-color: #1098ad;
-  color: #087f8c;
+  border-color: var(--accent);
+  color: var(--accent-dark);
 }
 
 .bibtex-details .sourceCode {
@@ -230,6 +289,7 @@ body {
 }
 
 .profile-link {
+  color: #736b54;
   display: inline-block;
   margin: 0.25rem 0.65rem 0.15rem 0;
   font-size: 0.92rem;
@@ -238,8 +298,10 @@ body {
 
 .dissertation-announcement,
 .dissertation-page {
-  border-left: 0.3rem solid #1098ad;
-  background: #f2f9fa;
+  --accent: #36858f;
+  --accent-dark: #36858f;
+  border-left: 0.3rem solid var(--accent);
+  background: var(--accent-pale);
   padding: 1.25rem 1.4rem;
   margin: 1.8rem 0;
   border-radius: 0.25rem;
@@ -252,7 +314,7 @@ body {
 }
 
 .dissertation-kicker {
-  color: #087f8c;
+  color: var(--accent-dark);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -267,9 +329,9 @@ body {
   display: inline-block;
   padding: 0.55rem 1rem;
   margin: 0.35rem 0.45rem 0.15rem 0;
-  border: 1px solid #1098ad;
+  border: 1px solid var(--accent);
   border-radius: 0.2rem;
-  color: #087f8c;
+  color: var(--accent-dark);
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.025em;
@@ -278,14 +340,14 @@ body {
 
 .dissertation-btn-primary,
 .dissertation-btn:hover {
-  background: #1098ad;
+  background: var(--accent-dark);
   color: #fff;
   text-decoration: none;
 }
 
 .dissertation-btn-primary:hover {
-  background: #087f8c;
-  border-color: #087f8c;
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
   color: #fff;
 }
 
@@ -306,7 +368,7 @@ body {
 }
 
 .music-kicker {
-  color: #087f8c;
+  color: var(--accent-dark);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -337,4 +399,42 @@ body {
     height: 70vh;
     min-height: 30rem;
   }
+}
+
+/* Warm, restrained highlights for teaching and contact. */
+.approachability-panel {
+  border-left: 0.3rem solid var(--cooperative);
+  background: #f8fae9;
+  padding: 1rem 1.2rem;
+  margin: 1.25rem 0;
+  border-radius: 0.25rem;
+}
+.approachability-panel h2 { margin-top: 0; }
+.approachability-panel p:last-child { margin-bottom: 0; }
+
+.music-page .dissertation-btn-primary {
+  background: var(--accent);
+  color: #252a32;
+}
+.music-page .dissertation-btn-primary:hover {
+  background: var(--accent-dark);
+  color: #fff;
+}
+
+a[href="mailto:scheffin@posteo.com"] {
+  color: #467154;
+}
+
+a[href="https://www.uni-stuttgart.de/"],
+a[href="https://www.isa.uni-stuttgart.de/institut/team/Oesting/"] {
+  color: #408aa8;
+}
+
+a.dissertation-btn-primary[href$="research.html"] {
+  --accent: #36858f;
+  --accent-dark: #36858f;
+}
+
+.v-center-container .approachability-panel {
+  background-color: #accdbe;
 }

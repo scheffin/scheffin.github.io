@@ -8,13 +8,15 @@ I am a PhD candidate in mathematics at the [University of Stuttgart](https://www
 
 My research lies at the intersection of extreme value theory, stochastic processes, time series, and asymptotic statistics.
 
-I recently submitted my doctoral dissertation and am looking for postdoctoral positions.
+I recently defended my doctoral dissertation and am looking for postdoctoral positions.
 
 [Explore my research](research.qmd){.dissertation-btn .dissertation-btn-primary}
 
+:::: {.approachability-panel}
+
 ## Contact
 
-Email: [ioan.scheffel@mathematik.uni-stuttgart.de](mailto:ioan.scheffel@mathematik.uni-stuttgart.de)
+Email: [scheffin@posteo.com](mailto:scheffin@posteo.com)
 
 Affiliation: University of Stuttgart
 
@@ -22,6 +24,8 @@ Affiliation: University of Stuttgart
 [Google Scholar](https://scholar.google.com/scholar?q=%22Ioan+Scheffel%22){.profile-link target="_blank" rel="noopener noreferrer"}
 [arXiv](https://arxiv.org/search/?query=Ioan+Scheffel&searchtype=author){.profile-link target="_blank" rel="noopener noreferrer"}
 [GitHub](https://github.com/scheffin){.profile-link target="_blank" rel="me noopener noreferrer"}
+
+::::
 :::
 
 ::: {.column width="35%"}
@@ -31,7 +35,7 @@ Affiliation: University of Stuttgart
 
 ::: {.dissertation-announcement}
 ::: {.dissertation-kicker}
-New dissertation · 2026
+Dissertation · 2026
 :::
 
 ### Modeling and Statistical Analysis of Extremes in Stationary Stochastic Processes
